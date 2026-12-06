@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Amazon Ember", ui-sans-serif, system-ui, sans-serif;
+
+    --color-ink: #4E4E4E;
+    --color-muted: #A7A7A7;
+    --color-ok: #13BD73;
+    --color-warning: #FF5619;
+    --color-danger: var(--color-red-600);
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_Th.ttf") format("truetype");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_ThIt.ttf") format("truetype");
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_Lt.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_LtIt.ttf") format("truetype");
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_Rg.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_RgIt.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/Amazon-Ember-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/Amazon-Ember-MediumItalic.ttf") format("truetype");
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_Bd.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_BdIt.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_He.ttf") format("truetype");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Amazon Ember";
+    src: url("/fonts/AmazonEmber_HeIt.ttf") format("truetype");
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+* {
+    font-family: "Amazon Ember", ui-sans-serif, system-ui, sans-serif;
+    -webkit-user-select: text;
+    user-select: text;
+}
+
+*:focus {
+    outline-color: #4E4E4E;
+}
+
+body {
+    background-color: #EAF2F7;
+    overflow-y: scroll;
+}
+
+button {
+    border-radius: 0.375rem;
+}
+
+main {
+    min-height: 100vh;
+}
+
+.color-4E4E4E {
+    color: #4E4E4E;
+}
+
+.bg-4E4E4E {
+    background-color: #4E4E4E;
+}
+
+.bg-ai {
+    background: #0E7CF7;
+    background: linear-gradient(90deg, rgba(14, 124, 247, 1) 0%, rgba(162, 143, 252, 1) 100%);
+}
+
+.color-A7A7A7 {
+    color: #A7A7A7;
+}
+
+.color-138CBD {
+    color: #138CBD;
+}
+
+.bg-4CAF50 {
+    background-color: #4CAF50;
+}
+
+.bg-E5F3FD {
+    background-color: #E5F3FD;
+}
+
+.bg-138CBD {
+    background-color: #138CBD;
+}
+
+.color-309AC7 {
+    color: #309AC7;
+}
+
+.outline-309AC7 {
+    outline: 1px solid #309AC7;
+}
+
+.border-138CBD {
+    border: 1px solid #138CBD;
+}
+
+.bg-15B46F {
+    background-color: #15B46F;
+}
+
+.color-BBBEC0 {
+    color: #BBBEC0;
+}
+
+.border-BBBEC0 {
+    border: 1px solid #BBBEC0;
+}
+
+.bg-BD1313 {
+    background-color: #BD1313;
+}
+
+.bg-E9E9E9 {
+    background-color: #E9E9E9;
+}
+
+.scroll-invisivel::-webkit-scrollbar {
+    display: none;
+}
+
+.bg-13BD73 {
+    background-color: #13BD73;
+}
+
+.bg-beae02 {
+    background-color: #beae02;
+}
+
+.color-FF5619 {
+    color: #FF5619;
+}
+
+.border-D9D9D9 {
+    border: 1px solid #D9D9D9;
+}
+
+.bg-0D516C {
+    background-color: #0D516C;
+}
+
+.bg-CFBE00 {
+    background-color: #CFBE00;
+}
+
+.bg-ACACAC {
+    background-color: #ACACAC;
+}
+
+.boder-BD1313 {
+    border: 1px solid #BD1313;
+
+    &:focus {
+        outline: 1px solid #BD1313;
+    }
+}
+
+.bg-CF0000 {
+    background-color: #CF0000;
+}
+
+.bg-FC844A {
+    background-color: #FC844A;
+}
+
+.barra {
+    height: 28px;
+    border-radius: 4px;
+    width: 5px;
+    background-color: #138CBD;
+}
+
+.bg-5800A4 {
+    background-color: #5800A4;
+}
+
+.bg-6E72DE {
+    background-color: #6E72DE;
+}
+
+.bg-00A4A4 {
+    background-color: #00A4A4;
+}
+
+.bg-12779F {
+    background-color: #12779F;
+}
+
+.linha {
+    height: 1px;
+    background-color: #D9D9D9;
+    width: 100%;
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(120, 120, 120, 0.4);
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(120, 120, 120, 0.7);
+}

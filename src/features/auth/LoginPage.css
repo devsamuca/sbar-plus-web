@@ -1,0 +1,18 @@
+.img-login {
+    height: 45em;
+}
+
+.bg-image {
+    background: #138CBD;
+    background: linear-gradient(180deg, rgba(19, 140, 189, 1) 0%, rgba(18, 119, 159, 1) 37%, rgba(9, 64, 87, 1) 100%);
+}
+
+.loading {
+    max-height: 20px;
+}
+
+@media (max-height: 768px) {
+    .img-login {
+        height: 29em;
+    }
+}

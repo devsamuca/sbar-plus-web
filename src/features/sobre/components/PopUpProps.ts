@@ -1,0 +1,1 @@
+export type PopUpProps = { setVisibility: (visible: boolean) => void, visible: boolean }

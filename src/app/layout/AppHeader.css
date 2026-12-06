@@ -1,0 +1,59 @@
+.icon {
+    max-height: 17px;
+}
+
+.user {
+    max-height: 22px;
+}
+
+.user-arrow {
+    max-height: 10px;
+}
+
+.header-item {
+    padding: 5px 10px;
+    border-radius: 5px;
+
+    &:hover {
+        background-color: #eaeaea;
+    }
+}
+
+.row{
+    position: absolute;
+    top: 45px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #A7A7A7;
+}
+
+.user-menu{
+    max-height: 38px;
+}
+
+.loading-header{
+    height: 4px;
+    width: 0;
+    background-color: #138CBD;
+    animation: loading 2s linear infinite;
+}
+
+.static-header{
+    height: 4px;
+    width: 100%;
+    background-color: #138dbd00;
+}
+
+@keyframes loading {
+    0%{
+        width: 0;
+    }
+    50%{
+        width: 50%;
+    }
+    100%{
+        width: 100%;
+    }
+}
+
